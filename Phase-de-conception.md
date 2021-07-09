@@ -27,6 +27,7 @@ Sommaire
 - Optimiser l'organisation de ses différentes ressources  
 - Gagner du temps au quotidien dans son travail
 - Pouvoir bénéficier d'une interaction avec d'autres développeurs et profiter de leurs expériences  
+
 [Haut de la page](#top)
 
 # Personas
