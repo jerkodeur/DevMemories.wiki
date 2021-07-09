@@ -6,4 +6,4 @@ Vous aller pouvoir retrouver ici toutes les informations concernant mon projet D
 
 Table des matières:
 
-- [Historique / mémoire]() _Le pourquoi, le comment, l'historique du projet.
+- [Historique / mémoire]() _Le pourquoi, le comment, l'historique du projet._
