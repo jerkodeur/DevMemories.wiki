@@ -2,6 +2,7 @@ Découvrez ici les différentes étapes préalables à la réalisation de mon pr
 
 Sommaire
 - [QQOQCP - Définition des besoins]()
+- [Personas]()
 
 # QQOQCP - Définition des besoins
 ### Qui ? _A qui s'adresse mon application ?_
