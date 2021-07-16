@@ -1,5 +1,5 @@
 # Configuration du projet
-### Installation du projet en local avec Symfony
+## Installation du projet en local avec Symfony
 ```sh
 # Vérification des vulnérabilités
 symfony check:security
@@ -13,39 +13,71 @@ symfony new devMemories --version=5.3
 # Activer TLS
 symfony server:ca:install
 ```
-- Création d'une branche dev et d'une branche de configuration
-- Création des dossiers nécessaires
 - Création d'un fichier .env.local
 - Informer le Readme avec les instructions pour installer le projet
 #### Compléter le .gitignore
 - ajouter .vscode
-### Mise en place du dépôt Github
+## Mise en place du dépôt Github
 - Création du dépôt
-- Mise en place d'issues et de milestones
 - Connecter le dépôt local avec le dépôt distant
-### Installation des différentes dépendances
-#### Installation de WebPack encore
+```sh
+# Création du Readme.md s'il n'est pas déjà existant
+echo "# DevMemories" >> README.md
+git add README.md
+git commit -m "first commit"
+# Modifie la branche master en main
+git branch -M main
+# Connecte le répertoire local au répertoire distant
+git remote add origin git@github.com:jerkodeur/DevMemories.git
+git push -u origin main
+
+```
+## Installation des différentes dépendances
+### Installation de WebPack encore
 [Configurer Encore](https://symfony.com/doc/current/frontend/encore/simple-example.html) - 
 [Activer le SCSS](https://symfony.com/doc/current/frontend/encore/css-preprocessors.html) - 
 [PostCss](https://symfony.com/doc/current/frontend/encore/postcss.html) - 
 [Installer et configurer boostrap](https://symfony.com/doc/current/frontend/encore/bootstrap.html)
 ```sh 
-# Installation de webpack-encore
+### Installation de webpack-encore
 composer require symfony/webpack-encore-bundle
+```
+### Installation de yarn si nécessaire
+#### Sur Linux
+```sh
+# Installation via le dépôt officiel de Yarn
+sudo curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+sudo sh -c "echo 'deb https://dl.yarnpkg.com/debian/ stable main' >> /etc/apt/sources.list"
+sudo apt update
 
-# Installation de yarn si nécessaire
+# Si Node.js est déjà présent sur la machine
+sudo apt --no-install-recommends install yarn
 
-# Installation de SASS
+# Sinon
+sudo apt install yarn
+
+# Vérification de la version de Yarn
+yarn --version
+```
+
+### Installation de SASS
+```sh
 yarn add sass-loader@^12.0.0 sass --dev
 
-# installation de bootstrap
-yarn add bootstrap@next
+```
 
-# installation de Jquery, popperjs
+### Installation de bootstrap
+```sh
+yarn add bootstrap@next
+```
+
+### Installation de Jquery, popperjs
+```sh
 # jQuery is only required in versions prior to Bootstrap 5
  yarn add jquery @popperjs/core --dev
+```
 
-# installation de postCss
+### Installation de postCss
+```sh
 yarn add postcss-loader autoprefixer --dev
 ```
-### Raccorder le dépôt local et distant
