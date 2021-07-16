@@ -28,9 +28,9 @@ Sommaire
 - Gagner du temps au quotidien dans son travail
 - Pouvoir bénéficier d'une interaction avec d'autres développeurs et profiter de leurs expériences  
 
-[Haut de la page](#top)
+[⬆️ Haut de la page](#top)
 
 # Personas
 ![](https://zupimages.net/up/21/27/8n3o.png)![](https://zupimages.net/up/21/27/053u.png)
 
-[Haut de la page](#top)
+[⬆️ Haut de la page](#top)
