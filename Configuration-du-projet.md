@@ -1,5 +1,18 @@
+<a name="top"></a>
 # Configuration du projet
-## Installation du projet en local avec Symfony
+> ### Sommaire
+> - [Installation du projet en local avec Symfony](#install_symfony)  
+> - [Mise en place du dépôt Github](#github)  
+> - [Installation des différentes dépendances](#dependencies)  
+>     - [yarn](#yarn)  
+>     - [Webpack](#webpack)  
+>         - [SASS](#sass)
+>         - [bootstrap](#bootstrap)  
+>         - [jquery / popperJs](#jquery)
+>         - [postCSS](#postcss)  
+
+
+##<a name="install_symfony"></a> Installation du projet en local avec Symfony
 ```sh
 # Vérification des vulnérabilités
 symfony check:security
@@ -16,8 +29,10 @@ symfony server:ca:install
 - Création d'un fichier .env.local
 - Informer le Readme avec les instructions pour installer le projet
 #### Compléter le .gitignore
-- ajouter .vscode
-## Mise en place du dépôt Github
+- ajouter .vscode  
+
+[⬆️ Haut de la page](#top)
+## <a name="github"></a>Mise en place du dépôt Github
 - Création du dépôt
 - Connecter le dépôt local avec le dépôt distant
 ```sh
@@ -32,8 +47,10 @@ git remote add origin git@github.com:jerkodeur/DevMemories.git
 git push -u origin main
 
 ```
-## Installation des différentes dépendances
-### Installation de WebPack encore
+
+[⬆️ Haut de la page](#top)
+## <a name="depencencies"></a>Installation des différentes dépendances
+### <a name="webpack"></a> Installation de WebPack encore
 [Configurer Encore](https://symfony.com/doc/current/frontend/encore/simple-example.html) - 
 [Activer le SCSS](https://symfony.com/doc/current/frontend/encore/css-preprocessors.html) - 
 [PostCss](https://symfony.com/doc/current/frontend/encore/postcss.html) - 
@@ -42,7 +59,9 @@ git push -u origin main
 ### Installation de webpack-encore
 composer require symfony/webpack-encore-bundle
 ```
-### Installation de yarn si nécessaire
+
+[⬆️ Haut de la page](#top)
+### <a name="yarn"></a> Installation de yarn si nécessaire
 #### Sur Linux
 ```sh
 # Installation via le dépôt officiel de Yarn
@@ -60,24 +79,25 @@ sudo apt install yarn
 yarn --version
 ```
 
-### Installation de SASS
+### <a name="sass"></a> Installation de SASS
 ```sh
 yarn add sass-loader@^12.0.0 sass --dev
 
 ```
 
-### Installation de bootstrap
+### <a name="bootstrap"></a> Installation de bootstrap
 ```sh
 yarn add bootstrap@next
 ```
 
-### Installation de Jquery, popperjs
+### <a name="jquery"></a> Installation de Jquery, popperjs
 ```sh
 # jQuery is only required in versions prior to Bootstrap 5
  yarn add jquery @popperjs/core --dev
 ```
 
-### Installation de postCss
+### <a name="postcss"></a> Installation de postCss
 ```sh
 yarn add postcss-loader autoprefixer --dev
 ```
+[⬆️ Haut de la page](#top)
