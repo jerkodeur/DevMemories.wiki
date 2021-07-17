@@ -1,3 +1,4 @@
 - [[DevMemories]]
-    - [[DevMemories#Conception]]
-= []()
+    - [[A propos]]
+    - [[Conception]]
+    - [[Mise en place du projet]]
