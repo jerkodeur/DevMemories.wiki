@@ -18,7 +18,7 @@
     - [[Contrôleurs]]
     - [[Entités]]
     - [[Fixtures]]
-    - [[make]]
+    - [[Maker]]
     - [[Services]]
     - [[Traduction]]
     - [[Templates Twig]]
