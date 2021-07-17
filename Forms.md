@@ -1,4 +1,3 @@
-# Forms
 [
 [Options des champs de formulaire](https://symfony.com/doc/current/reference/forms/types/form.html)
 ]
