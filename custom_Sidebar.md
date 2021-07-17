@@ -1,4 +1,0 @@
-- [[DevMemories]]
-    - [[A propos]]
-    - [[Conception]]
-    - [[Mise en place du projet]]
