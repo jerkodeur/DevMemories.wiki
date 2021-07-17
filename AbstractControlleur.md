@@ -1,6 +1,7 @@
 # AbstractController
 Fournit des fonctionnalités communes aux controlleurs  
-
+> ### Use
+- use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 > ### Implémentation
 - ServiceSubscriberInterface
 > ### Sommaire  
