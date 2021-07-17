@@ -3,7 +3,7 @@
 - [[Mise en place du projet]]
     - [Installation de yarn](Mise-en-place-du-projet#yarn)
     - [[Installation de composer]]
-    - [[webpack]]
+    - [Installation de webpack](Mise-en-place-du-projet#webpack)
 - [[Symfony]]
     - [[Bundles]]
     - [[Config]]
