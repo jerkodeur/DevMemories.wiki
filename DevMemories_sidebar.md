@@ -6,7 +6,7 @@
     - [Création du projet avec symfony](Mise-en-place-du-projet#symfony_new_project)
     - [Mise en place du dépôt Github](Mise-en-place-du-projet#github_create)
     - [Yarn](Mise-en-place-du-projet#yarn_install) -
-    [[Composer]]
+    [Composer](Mise-en-place-du-projet#composer_install)
     - [Installation de webpack](Mise-en-place-du-projet#webpack_encore_install)
         - [Bootstrap](Mise-en-place-du-projet#webpack_bootstrap_install) -
         [SCSS](Mise-en-place-du-projet#webpack_sass_install) -
