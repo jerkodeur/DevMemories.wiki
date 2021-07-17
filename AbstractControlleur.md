@@ -7,32 +7,32 @@ Fournit des fonctionnalités communes aux controlleurs
 > - ### [Variables](#Variables)  
 > - ### [Méthodes](#Méthodes)
 >     - [setContainer](#setContainer) `@internal`
->     - [getParameter](#getParameter) _Obtient un paramètre de conteneur par son nom_
+>     - [getParameter](#getParameter) `Obtient un paramètre de conteneur par son nom`
 >     - [getSubscribedServices](#getSubscribedServices) 
->     - [has](#has) _Renvoie vrai si l'identifiant du service est défini_
->     - [get](#get) _Obtient un service de conteneur par son identifiant_
->     - [generateUrl](#generateUrl) _Génère une URL à partir des paramètres donnéss_
->     - [forward](#forward) _Transfère la demande à un autre contrôleur_
->     - [redirect](#redirect) _Renvoie une RedirectResponse à l'URL donnéeL_
->     - [redirectToRoute](#redirectToRoute) _Renvoie une RedirectResponse à la route donnée avec les paramètres donnés_
->     - [json](#json) _Renvoie un JsonResponse qui utilise le composant sérialiseur s'il est activé, ou json_encode_
->     - [file](#file) _Renvoie un objet BinaryFileResponse avec le nom de fichier original ou personnalisé et l'en-tête de disposition_
->     - [addFlash](#addFlash) _Ajoute un message flash à la session en cours pour le type_
->     - [isGranted](#isGranted) _Vérifie si l'attribut est accordé par rapport au jeton d'authentification actuel et au sujet éventuellement fourni_
->     - [denyAccessUnlessGranted](#denyAccessUnlessGranted) _Lève une exception à moins que l'attribut ne soit accordé par rapport au jeton d'authentification actuel et optionnellement_
->     - [renderView](#renderView) _Renvoie une vue rendue_
->     - [render](#render) _Rend une vue_
->     - [renderForm](#renderForm) _Affiche une vue et définit le code d'état approprié lorsqu'un formulaire est répertorié dans les paramètres_
->     - [stream](#stream) _Diffuse une vue_
->     - [createNotFoundException](#createNotFoundException) _Retourne une NotFoundHttpException_
->     - [createAccessDeniedException](#createAccessDeniedException) _Retourne une AccessDeniedException_
->     - [createForm](#createForm) _Crée et renvoie une instance de formulaire à partir du type du formulaire_
->     - [createFormBuilder](#createFormBuilder) _Répète et renvoie une instance de générateur de formulaire_
->     - [getDoctrine](#getDoctrine) _Raccourci pour retourner le service Doctrine Registry_
->     - [getUser](#getUser) _Obtenir un utilisateur à partir du de jetons de sécurité stocké_
->     - [isCsrfTokenValid](#isCsrfTokenValid) _Vérifie la validité d'un jeton CSRF_
->     - [dispatchMessage](#dispatchMessage) _Envoie un message au bus_
->     - [addLink](#addLink) _Ajoute un en-tête Link HTTP à la réponse actuelle_
+>     - [has](#has) `Renvoie vrai si l'identifiant du service est défini`
+>     - [get](#get) `Obtient un service de conteneur par son identifiant`
+>     - [generateUrl](#generateUrl) `Génère une URL à partir des paramètres donnés`
+>     - [forward](#forward) `Transfère la demande à un autre contrôleur`
+>     - [redirect](#redirect) `Renvoie une RedirectResponse à l'URL donnée`
+>     - [redirectToRoute](#redirectToRoute) `Renvoie une RedirectResponse à la route donnée avec les paramètres donnés`
+>     - [json](#json) `Renvoie un JsonResponse qui utilise le composant sérialiseur s'il est activé, ou json_encode`
+>     - [file](#file) `Renvoie un objet BinaryFileResponse avec le nom de fichier original ou personnalisé et l'en-tête de disposition`
+>     - [addFlash](#addFlash) `Ajoute un message flash à la session en cours pour le type`
+>     - [isGranted](#isGranted) `Vérifie si l'attribut est accordé par rapport au jeton d'authentification actuel et au sujet éventuellement fourni`
+>     - [denyAccessUnlessGranted](#denyAccessUnlessGranted) `Lève une exception à moins que l'attribut ne soit accordé par rapport au jeton d'authentification actuel et optionnellement`
+>     - [renderView](#renderView) `Renvoie une vue rendue`
+>     - [render](#render) `Rend une vue`
+>     - [renderForm](#renderForm) `Affiche une vue et définit le code d'état approprié lorsqu'un formulaire est répertorié dans les paramètres`
+>     - [stream](#stream) `Diffuse une vue`
+>     - [createNotFoundException](#createNotFoundException) `Retourne une NotFoundHttpException`
+>     - [createAccessDeniedException](#createAccessDeniedException) `Retourne une AccessDeniedException`
+>     - [createForm](#createForm) `Crée et renvoie une instance de formulaire à partir du type du formulaire`
+>     - [createFormBuilder](#createFormBuilder) `Répète et renvoie une instance de générateur de formulaire`
+>     - [getDoctrine](#getDoctrine) `Raccourci pour retourner le service Doctrine Registry`
+>     - [getUser](#getUser) `Obtenir un utilisateur à partir du de jetons de sécurité stocké`
+>     - [isCsrfTokenValid](#isCsrfTokenValid) `Vérifie la validité d'un jeton CSRF`
+>     - [dispatchMessage](#dispatchMessage) `Envoie un message au bus`
+>     - [addLink](#addLink) `Ajoute un en-tête Link HTTP à la réponse actuelle`
 
 ## AbstractController
 ### Variables
