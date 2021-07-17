@@ -6,7 +6,7 @@ Fournit des fonctionnalités communes aux controlleurs
 > ### Sommaire  
 > - ### [Variables](#Variables)  
 > - ### [Méthodes](#Méthodes)
->     - [setContainer](#setContainer) _@internal_
+>     - [setContainer](#setContainer) `@internal`
 >     - [getParameter](#getParameter) _Obtient un paramètre de conteneur par son nom_
 >     - [getSubscribedServices](#getSubscribedServices) 
 >     - [has](#has) _Renvoie vrai si l'identifiant du service est défini_
