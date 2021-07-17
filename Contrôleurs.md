@@ -2,4 +2,4 @@
 # Documentation sur les différents contrôleurs de Symfony
 Fournit des fonctionnalités communes aux controlleurs
 
-[[AbstractControlleur]](#AbstractControlleur)
+[[AbstractControlleur]]
