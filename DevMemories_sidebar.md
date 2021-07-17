@@ -1,6 +1,7 @@
 - [[A propos]]
     - [[Phase de conception]]
 - [[Mise en place du projet]]
+    - [Création du projet avec symfony](Mise-en-place-du-projet#symfony_new_project)
     - [Installation de yarn](Mise-en-place-du-projet#yarn)
     - [[Installation de composer]]
     - [Installation de webpack](Mise-en-place-du-projet#webpack)
