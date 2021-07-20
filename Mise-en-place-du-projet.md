@@ -55,7 +55,9 @@ git push -u origin main
 [Configurer Encore](https://symfony.com/doc/current/frontend/encore/simple-example.html) - 
 [Activer le SCSS](https://symfony.com/doc/current/frontend/encore/css-preprocessors.html) - 
 [PostCss](https://symfony.com/doc/current/frontend/encore/postcss.html) - 
-[Installer et configurer boostrap](https://symfony.com/doc/current/frontend/encore/bootstrap.html)
+[Installer et configurer boostrap](https://symfony.com/doc/current/frontend/encore/bootstrap.html) - 
+[Définir plusieurs configurations webpack](https://symfony.com/doc/current/frontend/encore/advanced-config.html) - 
+[Compilez vos ressources avec Symfony Encore](http://iulianpopa.ro/symfony/2017/06/18/symfony-encore/)
 ```sh 
 ### Installation de webpack-encore
 composer require symfony/webpack-encore-bundle
