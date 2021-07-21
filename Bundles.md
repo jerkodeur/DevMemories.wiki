@@ -1,5 +1,5 @@
 <a name="faker"></a>
-####  - Faker
+### Faker
 [Documentation officielle](https://github.com/fzaninotto/Faker)
 > `Création de fausses données pour les fixtures`
 ```sh
