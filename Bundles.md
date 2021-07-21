@@ -1,4 +1,4 @@
-> Faker `Création de fausses données pour les fixtures`
+####  - Faker `Création de fausses données pour les fixtures`
 ```sh
 # Installer le bundle
 composer require fzaninotto/faker --dev
@@ -23,4 +23,22 @@ class ColorFixtures extends Fixture
         $manager->flush();
     }
 }
+```
+
+### doctrine-extensions-bundle
+[[Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc)]
+#### Installation
+```sh
+composer require stof/doctrine-extensions-bundle
+```
+#### Slug
+```sh
+# Entity
+use Gedmo\Mapping\Annotation as Gedmo;
+
+/**
+ * @Gedmo\Slug(fields={"title", "created"}, style="camel", separator="_", updatable=false, unique=false, dateFormat="d/m/Y H-i-s")
+ * @Doctrine\ORM\Mapping\Column(length=128, unique=true)
+ */
+private $slug;
 ```
