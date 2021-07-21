@@ -1,5 +1,5 @@
 <a name="faker"></a>
-### Faker
+## Faker
 [Documentation officielle](https://github.com/fzaninotto/Faker)
 > `Création de fausses données pour les fixtures`
 ```sh
@@ -28,13 +28,13 @@ class ColorFixtures extends Fixture
 }
 ```
 
-### doctrine-extensions-bundle
+## doctrine-extensions-bundle
 [Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc)
 #### Installation
 ```sh
 composer require stof/doctrine-extensions-bundle
 ```
-#### Slug
+### Slug
 ```sh
 # Entity
 use Gedmo\Mapping\Annotation as Gedmo;
