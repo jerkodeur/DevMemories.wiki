@@ -29,7 +29,7 @@ class ColorFixtures extends Fixture
 ```
 
 ### doctrine-extensions-bundle
-[[Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc)]
+[Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc)
 #### Installation
 ```sh
 composer require stof/doctrine-extensions-bundle
