@@ -1,5 +1,7 @@
 <a name="faker"></a>
-####  - Faker `Création de fausses données pour les fixtures`
+####  - Faker
+[Documentation officielle](https://github.com/fzaninotto/Faker)
+> `Création de fausses données pour les fixtures`
 ```sh
 # Installer le bundle
 composer require fzaninotto/faker --dev
