@@ -1,3 +1,4 @@
+<a name="faker"></a>
 ####  - Faker `Création de fausses données pour les fixtures`
 ```sh
 # Installer le bundle
