@@ -1,13 +1,11 @@
-[
-[Options des champs de formulaire](https://symfony.com/doc/current/reference/forms/types/form.html)
-]
+[Options des champs de formulaire](https://symfony.com/doc/current/reference/forms/types/form.html) - 
+[Symfony Forms documentaion](https://symfony.com/doc/current/forms.html)
 
 ## [Validations](https://symfony.com/doc/current/forms.html)
-[
 [Intercepter les erreurs](https://symfony.com/doc/current/validation.html#using-the-validator-service) - 
 [Les différentes contraintes](https://symfony.com/doc/current/validation.html#constraints) -
 [Gérer plusieurs niveaux d'erreurs](https://symfony.com/doc/current/validation/severity.html)
-]
+
 ### Activer le validator
 ```php
 # config/packages/framework.yaml
