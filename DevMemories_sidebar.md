@@ -20,6 +20,7 @@
     - [[Fixtures]]
     - [[Forms]]
     - [[Maker]]
+    - [[Securité]]
     - [[Services]]
     - [[Traductions]]
     - [[Templates Twig]]
