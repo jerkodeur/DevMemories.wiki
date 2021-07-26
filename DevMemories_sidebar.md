@@ -20,7 +20,7 @@
     - [[Fixtures]]
     - [[Forms]]
     - [[Maker]]
-    - [[Reqêtes]]
+    - [[Requêtes]]
     - [[Securité]]
     - [[Services]]
     - [[Traductions]]
