@@ -1,8 +1,8 @@
 <a name="top"></a>
 # Table des matières
-- [ckeditor-bundle](#ckeditor)
-- [doctrine-extensions-bundle](#doctrineExtensionsBundle)
-- [Faker](#faker)
+- [ckeditor-bundle](#ckeditor) `Editeur WYSIWYG`
+- [doctrine-extensions-bundle](#doctrineExtensionsBundle) `Nouvelles fonctionnalités pour Doctrine`
+- [Faker](#faker) `Création de fausses données`
 - [verify-email-bundle](#verifyEmail)
 
 <a name="ckeditor"></a>
