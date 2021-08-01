@@ -1,7 +1,21 @@
+<a name="top"></a>
 # Table des matières
-- [verify-email-bundle](#verifyEmail)
-- [Faker](#faker)
+- [ckeditor-bundle](#ckeditor)
 - [doctrine-extensions-bundle](#doctrineExtensionsBundle)
+- [Faker](#faker)
+- [verify-email-bundle](#verifyEmail)
+
+<a name="ckeditor"></a>
+## CKEditor
+[Installation](https://symfony.com/doc/current/bundles/FOSCKEditorBundle/installation.html) | [Premiers pas avec FOSCKEditorBundle](https://symfony.com/doc/current/bundles/FOSCKEditorBundle/index.html)
+```sh
+composer require friendsofsymfony/ckeditor-bundle
+```
+### Installation de ckeditor
+- Avec la commande de bundle ```php bin/console ckeditor:install```
+- [Avec Webpack Encore](https://symfony.com/doc/current/bundles/FOSCKEditorBundle/installation.html#using-webpack-encore)
+
+[⬆️ Haut de la page](#top)
 
 <a name="verifyEmail"></a>
 ## verify-email-bundle
@@ -16,6 +30,8 @@ VerifyEmailBundle génère - et valide - une URL sécurisée et signée qui peut
 ```sh
 composer require symfonycasts/verify-email-bundle
 ```
+
+[⬆️ Haut de la page](#top)
 
 <a name="faker"></a>
 ## Faker
@@ -47,16 +63,18 @@ class ColorFixtures extends Fixture
 }
 ```
 
+[⬆️ Haut de la page](#top)
+
 <a name="doctrineExtensionsBundle"></a>
 ## doctrine-extensions-bundle
-[Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc)
+[Documentation officielle](https://github.com/doctrine-extensions/DoctrineExtensions/tree/v2.4.x/doc) | [Documentation symfony](https://symfony.com/doc/current/bundles/StofDoctrineExtensionsBundle/index.html)
 
 > Ce bundle permet l'intégration de DoctrineExtensions dans vos projets Symfony.
 > Caractéristiques
 > - Tree - cette extension automatise le processus de gestion de l'arborescence et ajoute des fonctions spécifiques à l'arborescence sur le référentiel.
 > - Translatable - vous offre une solution très pratique pour traduire des enregistrements dans différentes langues. Facile à installer, plus facile à utiliser.
-> - [[Sluggable]] - urlise vos champs spécifiés en un seul slug unique
-> - Timestampable - met à jour les champs de date lors de la création, de la mise à jour et même du changement de propriété.
+> - [Sluggable](#Sluggable) - urlise vos champs spécifiés en un seul slug unique
+> - [Timestampable](#Timestampable) - met à jour les champs de date lors de la création, de la mise à jour et même du changement de propriété.
 > - Blameable - met à jour les champs de chaîne ou d'association lors de la création, de la mise à jour et même du changement de propriété avec un nom d'utilisateur resp. Référence.
 > - Loggable - permet de suivre les modifications et l'historique des objets, prend également en charge la gestion des versions.
 > - Sortable - rend tout document ou entité triable
@@ -83,7 +101,9 @@ use Gedmo\Mapping\Annotation as Gedmo;
 private $slug;
 ```
 
-### Timestamp
+[⬆️ Haut de la page](#top)
+
+### Timestampable
 ```sh
 # Entity
 use Gedmo\Mapping\Annotation as Gedmo;
@@ -129,3 +149,5 @@ private $type;
  */
 private $published;
 ```
+
+[⬆️ Haut de la page](#top)
