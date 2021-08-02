@@ -1,11 +1,16 @@
 <a name="top"></a>
 
-# Sommaire
-[[Installation_et_configuration]]
+[Documentation officielle](https://symfony.com/doc/current/translation.html) | 
+[Installation et configuration d'un fournisseur tiers](https://symfony.com/doc/current/translation.html#installing-and-configuring-a-third-party-provider)
 
-- [Documentation officielle](https://symfony.com/doc/current/translation.html)
-- [Installation et configuration d'un fournisseur tiers](https://symfony.com/doc/current/translation.html#installing-and-configuring-a-third-party-provider)
+# Sommaire
+- [Installation et configuration](#install)
+- [Utilisation basique](#usage)
+- [Création du dictionnaire de traduction](#dictionnaire)
+- [Traduction dans les modèles](#template)
+- [Extraction du contenu de la traduction et mise à jour automatique des catalogues](#extract)
 <a name="install"><a/>
+
 ## Installation et configuration
 ```sh 
 composer require symfony/translation 
@@ -20,6 +25,7 @@ framework:
         default_path: '%kernel.project_dir%/translations'
 ```
 
+<a name="usage"></a>
 ## Utilisation basique
 ### Au niveau du contrôleur:
 ```php
@@ -122,3 +128,4 @@ php bin/console translation:update --force fr
 # Voir toutes les options de traductions possibles
 php bin/console translation:update --help
 ```
+[⬆️ Haut de la page](#top)
