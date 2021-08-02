@@ -32,4 +32,4 @@
     - [[package.json]]
     - [[.gitignore]]
 - [[ReactJs]]
-    - [[Config]]
+    - [[Configuration]]
