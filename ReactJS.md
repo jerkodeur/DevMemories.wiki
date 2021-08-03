@@ -4,7 +4,7 @@
 # Installation des paquets de base de React
 `yarn add react react-dom prop-types`
 
-# Permet de compiler less éléments JSX de React
+# Permet de transpiler JSX de React
 `yarn add @babel/preset-react --dev
 ```
 
