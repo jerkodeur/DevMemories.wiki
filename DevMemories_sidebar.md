@@ -31,5 +31,6 @@
     - [[composer.json]]
     - [[package.json]]
     - [[.gitignore]]
+- [[Git]]
 - [[ReactJS]]
     - [Configuration](ReactJS#Configuration)
