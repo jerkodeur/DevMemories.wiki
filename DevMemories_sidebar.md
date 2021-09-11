@@ -23,6 +23,7 @@
     - [[Repository]]
     - [[Requêtes]]
       - [[request]]
+        - [[attributes]]
     - [[Securité]]
     - [[Services]]
     - [[Traductions]]
