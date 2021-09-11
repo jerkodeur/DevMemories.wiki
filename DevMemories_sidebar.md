@@ -22,6 +22,7 @@
     - [[Maker]]
     - [[Repository]]
     - [[Requêtes]]
+      - [[request]]
     - [[Securité]]
     - [[Services]]
     - [[Traductions]]
